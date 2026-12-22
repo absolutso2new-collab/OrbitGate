@@ -1,12 +1,12 @@
-$ErrorActionPreference = "Stop"
+﻿$ErrorActionPreference = "Stop"
 Write-Host "========================================================" -ForegroundColor Cyan
-Write-Host "     Building Antigravity Gateway (Release)" -ForegroundColor Cyan
+Write-Host "     Building OrbitGate (Release)" -ForegroundColor Cyan
 Write-Host "========================================================" -ForegroundColor Cyan
 Write-Host ""
 
 $msBuild = "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\msbuild.exe"
 $cscTool = Join-Path $PSScriptRoot "tools\roslyn_netfx"
-$slnPath = Join-Path $PSScriptRoot "Antigravity Gateway.sln"
+$slnPath = Join-Path $PSScriptRoot "OrbitGate.sln"
 
 if (-not (Test-Path $msBuild)) {
     Write-Host "[ERROR] msbuild.exe not found at: $msBuild" -ForegroundColor Red
@@ -20,10 +20,11 @@ if ($LASTEXITCODE -eq 0) {
     Write-Host ""
     Write-Host "========================================================" -ForegroundColor Green
     Write-Host " [SUCCESS] Build completed successfully!" -ForegroundColor Green
-    Write-Host " Output: Antigravity Gateway\bin\Release\Antigravity Gateway.exe" -ForegroundColor Green
+    Write-Host " Output: OrbitGate\bin\Release\OrbitGate.exe" -ForegroundColor Green
     Write-Host "========================================================" -ForegroundColor Green
 } else {
     Write-Host ""
     Write-Host "[ERROR] Build failed with exit code $LASTEXITCODE" -ForegroundColor Red
     exit $LASTEXITCODE
 }
+

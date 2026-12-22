@@ -22,3 +22,5 @@ obj/
 .env
 relay-dumps/
 proxy_config.json
+
+Antigravity Gateway/

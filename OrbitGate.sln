@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 11.00
 # Visual Studio 2010
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Antigravity Gateway", "Antigravity Gateway\Antigravity Gateway.csproj", "{B62D1B14-CC6C-44C9-9EE7-AC442AF225F1}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrbitGate", "OrbitGate\OrbitGate.csproj", "{B62D1B14-CC6C-44C9-9EE7-AC442AF225F1}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -18,3 +18,4 @@ Global
 		HideSolutionNode = FALSE
 	EndGlobalSection
 EndGlobal
+

@@ -7,12 +7,12 @@
     <OutputType>WinExe</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>AntigravityGateway</RootNamespace>
-    <AssemblyName>Antigravity Gateway</AssemblyName>
+    <AssemblyName>OrbitGate</AssemblyName>
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <ProjectTypeGuids>{60DC8134-EBA5-43B8-BCC9-BB4BC16C2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
     <ApplicationManifest>app.manifest</ApplicationManifest>
-    <ApplicationIcon>Antigravity Gateway.ico</ApplicationIcon>
+    <ApplicationIcon>OrbitGate.ico</ApplicationIcon>
     <StartupObject>AntigravityGateway.App</StartupObject>
     <LangVersion>9.0</LangVersion>
     <CscToolPath Condition="Exists('$(MSBuildProjectDirectory)\..\tools\roslyn_netfx\csc.exe')">$(MSBuildProjectDirectory)\..\tools\roslyn_netfx</CscToolPath>
