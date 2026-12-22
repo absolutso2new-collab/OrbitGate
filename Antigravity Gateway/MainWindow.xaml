@@ -3,7 +3,7 @@
 	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
 	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
 	xmlns:antigravitygateway="clr-namespace:AntigravityGateway"
-	Title="Antigravity Gateway"
+	Title="OrbitGate"
 	Icon="assets/app-icon-v2.ico"
 	Height="588"
 	Width="756"
