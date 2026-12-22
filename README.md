@@ -4,6 +4,13 @@
 
 Isolated proxy gateway & launcher for Google Antigravity on Windows (C# / WPF). Routes traffic strictly for Antigravity without enabling a system-wide Windows proxy, blocks DNS/QUIC/WebRTC leaks, and supports HTTP/SOCKS5 proxies with auto-detection.
 
+![OrbitGate Demo](docs/media/orbitgate_demo.gif)
+
+### Screenshots
+| Dark (AMOLED) | Light | Settings |
+| :---: | :---: | :---: |
+| ![Dark](docs/media/og_dark.png) | ![Light](docs/media/og_light.png) | ![Settings](docs/media/og_settings.png) |
+
 ## Features
 - **Isolated Proxy Routing**: proxies only Antigravity traffic without touching your system proxy settings.
 - **Leak Protection**: blocks DNS, QUIC, and WebRTC leaks automatically.

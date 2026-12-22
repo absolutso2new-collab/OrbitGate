@@ -4,6 +4,13 @@
 
 适用于 Windows 的 Google Antigravity 隔离代理网关与启动器（C# / WPF）。仅代理 Antigravity 流量，不修改 Windows 系统代理，自动拦截 DNS/QUIC/WebRTC 泄漏，并支持任意 HTTP/SOCKS5 代理。
 
+![OrbitGate Demo](docs/media/orbitgate_demo.gif)
+
+### 界面截图
+| 深色模式 | 浅色模式 | 设置 |
+| :---: | :---: | :---: |
+| ![深色](docs/media/og_dark.png) | ![浅色](docs/media/og_light.png) | ![设置](docs/media/og_settings.png) |
+
 ## 功能特性
 - **隔离代理路由**：仅针对 Antigravity 走代理，不影响系统其他软件。
 - **防泄漏保护**：自动阻止 DNS、QUIC 与 WebRTC 泄漏。
