@@ -1,0 +1,92 @@
+﻿<Application
+	x:Class="AntigravityGateway.App"
+	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<Application.Resources>
+		<ResourceDictionary>
+			<SolidColorBrush x:Key="BgWindow" Color="#000000" />
+			<SolidColorBrush x:Key="BgHeader" Color="#050507" />
+			<SolidColorBrush x:Key="BgCard" Color="#0C0D12" />
+			<SolidColorBrush x:Key="BgSubCard" Color="#13151E" />
+			<SolidColorBrush x:Key="BgInput" Color="#11131B" />
+			<SolidColorBrush x:Key="BorderSubtle" Color="#222634" />
+			<SolidColorBrush x:Key="TextPrimary" Color="#F8FAFC" />
+			<SolidColorBrush x:Key="TextSecondary" Color="#B0B8C9" />
+			<SolidColorBrush x:Key="TextMuted" Color="#8892A6" />
+			<SolidColorBrush x:Key="HeaderBtnHover" Color="#171A24" />
+			<SolidColorBrush x:Key="HeaderBtnPressed" Color="#222736" />
+			<SolidColorBrush x:Key="CleanBtnBg" Color="#161924" />
+			<SolidColorBrush x:Key="CleanBtnHover" Color="#202536" />
+			<SolidColorBrush x:Key="CleanBtnPressed" Color="#2A3147" />
+			<SolidColorBrush x:Key="CleanBtnBorder" Color="#2B3145" />
+			<SolidColorBrush x:Key="CleanBtnFg" Color="#F1F5F9" />
+			<SolidColorBrush x:Key="ComboPopupBg" Color="#11131B" />
+			<SolidColorBrush x:Key="ComboItemHover" Color="#1E2333" />
+
+			<Style x:Key="CleanButton" TargetType="{x:Type Button}">
+				<Setter Property="Background" Value="{DynamicResource CleanBtnBg}" />
+				<Setter Property="Foreground" Value="{DynamicResource CleanBtnFg}" />
+				<Setter Property="FontSize" Value="12" />
+				<Setter Property="FontWeight" Value="Medium" />
+				<Setter Property="Padding" Value="12,6" />
+				<Setter Property="BorderThickness" Value="1" />
+				<Setter Property="BorderBrush" Value="{DynamicResource CleanBtnBorder}" />
+				<Setter Property="Cursor" Value="Hand" />
+				<Setter Property="Template">
+					<Setter.Value>
+						<ControlTemplate TargetType="{x:Type Button}">
+							<Border
+								Background="{TemplateBinding Background}"
+								BorderBrush="{TemplateBinding BorderBrush}"
+								BorderThickness="{TemplateBinding BorderThickness}"
+								CornerRadius="8"
+								Padding="{TemplateBinding Padding}">
+								<ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+							</Border>
+						</ControlTemplate>
+					</Setter.Value>
+				</Setter>
+				<Style.Triggers>
+					<Trigger Property="IsMouseOver" Value="True">
+						<Setter Property="Background" Value="{DynamicResource CleanBtnHover}" />
+						<Setter Property="Foreground" Value="{DynamicResource TextPrimary}" />
+					</Trigger>
+					<Trigger Property="IsPressed" Value="True">
+						<Setter Property="Background" Value="{DynamicResource CleanBtnPressed}" />
+					</Trigger>
+					<Trigger Property="IsEnabled" Value="False">
+						<Setter Property="Opacity" Value="0.45" />
+						<Setter Property="Cursor" Value="Arrow" />
+					</Trigger>
+				</Style.Triggers>
+			</Style>
+
+			<Style x:Key="PrimaryGreenButton" TargetType="{x:Type Button}">
+				<Setter Property="Background" Value="#16A34A" />
+				<Setter Property="Foreground" Value="#FFFFFF" />
+				<Setter Property="FontSize" Value="12.5" />
+				<Setter Property="FontWeight" Value="SemiBold" />
+				<Setter Property="Padding" Value="16,6" />
+				<Setter Property="BorderThickness" Value="0" />
+				<Setter Property="Cursor" Value="Hand" />
+				<Setter Property="Template">
+					<Setter.Value>
+						<ControlTemplate TargetType="{x:Type Button}">
+							<Border Background="{TemplateBinding Background}" CornerRadius="8" Padding="{TemplateBinding Padding}">
+								<ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+							</Border>
+						</ControlTemplate>
+					</Setter.Value>
+				</Setter>
+				<Style.Triggers>
+					<Trigger Property="IsMouseOver" Value="True">
+						<Setter Property="Background" Value="#22C55E" />
+					</Trigger>
+					<Trigger Property="IsPressed" Value="True">
+						<Setter Property="Opacity" Value="0.88" />
+					</Trigger>
+				</Style.Triggers>
+			</Style>
+		</ResourceDictionary>
+	</Application.Resources>
+</Application>

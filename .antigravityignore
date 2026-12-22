@@ -1,0 +1,9 @@
+# C# / .NET
+**/bin/
+**/obj/
+tools/
+.git/
+*.exe
+*.dll
+*.pdb
+*.log
